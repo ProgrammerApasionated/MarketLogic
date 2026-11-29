@@ -1,0 +1,18 @@
+from src.config import (
+    PROFILES_CSV_PATH,
+    RESPONSES_CSV_PATH,
+    SESSIONS_CSV_PATH,
+    SQLITE_SEQ_CSV_PATH
+)
+
+rutas = {
+    "Profiles": PROFILES_CSV_PATH,
+    "Responses": RESPONSES_CSV_PATH,
+    "Sessions": SESSIONS_CSV_PATH,
+    "SQLite Seq": SQLITE_SEQ_CSV_PATH,
+}
+
+print("--- VERIFICACIÓN DE RUTAS EN CONFIG.PY ---")
+for nombre, path in rutas.items():
+    estado = "EXISTE ✅" if path.exists() else "NO ENCONTRADO ❌"
+    print(f"{nombre:12} -> {path.name} | {estado}")

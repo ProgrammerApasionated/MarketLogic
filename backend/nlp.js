@@ -7,7 +7,7 @@ const LOCALES = {
       tecnica: "la tecnología, la ingeniería y el análisis lógico",
       creatividad: "las artes visuales, la conceptualización y el diseño de experiencias",
       social: "el desarrollo humano, la salud y la transformación social",
-      stabilidad: "la arquitectura de negocios, las finanzas y la gestión estratégica"
+      estabilidad: "la arquitectura de negocios, las finanzas y la gestión estratégica"
     },
     profesiones: {
       tecnica: ["Ingeniero/a de Software", "Arquitecto/a de Datos", "Especialista en Inteligencia Artificial", "Ingeniero/a Cloud", "Desarrollador/a Full-Stack"],
